@@ -1,0 +1,47 @@
+body {
+  transition: background 0.3s ease, color 0.3s ease;
+  font-family: "Segoe UI", sans-serif;
+}
+
+.stopwatch-card {
+  width: 100%;
+  max-width: 400px;
+  transition: background 0.3s ease;
+}
+
+.time-display {
+  font-size: 2.5rem;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+button {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.light-mode {
+  background: #f8f9fa;
+  color: #000;
+}
+
+.light-mode .stopwatch-card {
+  background: #ffffff;
+}
+
+.dark-mode {
+  background: #121212;
+  color: #ffffff;
+}
+
+.dark-mode .stopwatch-card {
+  background: #1f1f1f;
+}
+
+.dark-mode button {
+  color: #fff;
+}
